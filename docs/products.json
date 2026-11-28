@@ -1082,7 +1082,7 @@
       "id": "505193000000350102",
       "name": "Balad Offset Stand",
       "sku": "",
-      "image": "https://cdn3.zohoecommerce.com/product-images/BALAD_PIED_DEPORTE_AVEC_LAMPE_MIEL.png/505193000000350054/700x700?storefront_domain=www.strandroadireland.com",
+      "image": "https://cdn3.zohoecommerce.com/product-images/BALAD_PIED_DEPORTE_AVEC_LAMPE_CARBONE.png/505193000008347339/700x700?storefront_domain=www.strandroadireland.com",
       "url": "https://www.strandroadireland.com/products/balad-offset-stand/505193000000350102",
       "add_to_cart_url": "",
       "dimensions": "",
@@ -1108,7 +1108,7 @@
       "id": "505193000000350227",
       "name": "Balad Upright Stand",
       "sku": "",
-      "image": "https://cdn3.zohoecommerce.com/product-images/BALAD_PIED_A_PLANTER_OCRE_ROUGE.png/505193000000350187/700x700?storefront_domain=www.strandroadireland.com",
+      "image": "https://cdn3.zohoecommerce.com/product-images/BALAD_PIED_SIMPLE_AVEC_LAMPE_CACTUS-V2.png/505193000008347264/700x700?storefront_domain=www.strandroadireland.com",
       "url": "https://www.strandroadireland.com/products/balad-upright-stand/505193000000350227",
       "add_to_cart_url": "",
       "dimensions": "",
@@ -8717,6 +8717,19 @@
       "sku": "",
       "image": "https://cdn3.zohoecommerce.com/product-images/MOOON_LAMPE_H41_CACTUS_SKU_530382.png/505193000003975624/700x700?storefront_domain=www.strandroadireland.com",
       "url": "https://www.strandroadireland.com/products/mooon-lamp-h41/505193000003975429",
+      "add_to_cart_url": "",
+      "dimensions": "",
+      "category_ids": [
+        "505193000000079018",
+        "505193000000202002"
+      ]
+    },
+    {
+      "id": "505193000004676184",
+      "name": "Mooon! Pendant Light D15",
+      "sku": "",
+      "image": "https://cdn3.zohoecommerce.com/product-images/MOOON_SUSPENSION_SIMPLE_D15_CACTUS_SKU_536082_OFF.png/505193000004676286/700x700?storefront_domain=www.strandroadireland.com",
+      "url": "https://www.strandroadireland.com/products/mooon-pendant-light-d15/505193000004676184",
       "add_to_cart_url": "",
       "dimensions": "",
       "category_ids": [
